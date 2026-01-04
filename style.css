@@ -1,0 +1,26 @@
+body {
+    font-family: Arial;
+    text-align: center;
+    background: #fff3e0;
+}
+
+header {
+    padding: 50px;
+    background: #ff7043;
+    color: white;
+}
+
+.btn {
+    padding: 10px 20px;
+    background: white;
+    color: #ff7043;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.menu-item {
+    margin: 20px;
+    padding: 15px;
+    background: white;
+    border-radius: 8px;
+}
